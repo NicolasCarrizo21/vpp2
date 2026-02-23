@@ -1,0 +1,875 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+body{
+    font-family: "Carlito", sans-serif;
+    opacity: 1;
+    transition: opacity 0.1s ease;
+    animation: fadeIn 0.2s ease-in;
+}
+body.fade-out{
+    opacity: 0;
+}
+@keyframes fadeIn{
+    from{
+        opacity: 0;
+    }
+    to{
+        opacity: 1;
+    }
+}
+a{
+    text-decoration: none;
+    color:black;
+    transition: all 0.4s ease;
+}
+.nav1 a:hover{
+    color: rgb(75, 75, 238);
+
+}
+header{
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    background-color: white;
+    box-shadow: 0 4px 15px rgba(102, 126, 234, 0.4);
+}
+.nav1{
+    padding: 20px;
+}
+.img1{
+    width: 70px;
+}
+.div1{
+    display: flex;
+    align-items: center;
+    text-align: center;
+    justify-content: flex-start;
+    padding: 30px;
+    color: white;
+    font-size: 20px;
+    text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.7);
+}
+.div2{
+    padding: 30px;
+    display: flex;
+    justify-content: flex-end;
+    color: white;
+    font-size: 25px;
+    text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.7);
+}
+.sec1{
+    background-image: linear-gradient(rgba(41,98,255,0.4),rgba(41,98,255,0.4)),url(img/alumnos\ estudiando2.jpg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    height: 70vh;
+    width: 100%;
+}
+.sec2{
+    background-image: linear-gradient(rgba(41,98,255,0.4),rgba(41,98,255,0.4)),url(img/alumnos2.jpg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    height: 70vh;
+    width: 100%;
+    padding: 40px;
+}
+.sec3{
+    background-image: linear-gradient(rgba(41,98,255,0.4),rgba(41,98,255,0.4)),url(img/pestudiando2.jpg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    height: 80vh;
+    width: 100%;
+    padding: 40px;
+}
+.sec4{
+    display: flex;
+    justify-content: center;
+    margin-top: 10px;
+}
+.sec5{
+    background-image: linear-gradient(rgba(41,98,255,0.4),rgba(41,98,255,0.4)),url(img/pestudiando2.jpg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    height: 80vh;
+    width: 100%;
+    padding: 40px;
+}
+.sec6{
+    display: flex;
+    justify-content: center;
+    margin-top: 10px;
+}
+.sec7{
+    background-image:  linear-gradient(rgba(41,98,255,0.4),rgba(41,98,255,0.4)),url(img/pestudiando2.jpg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    height: 80vh;
+    width: 100%;
+    padding: 40px;
+}
+.sec8{
+    background-image:  linear-gradient(rgba(41,98,255,0.4),rgba(41,98,255,0.4)),url(img/nivel\ inicial2.jpg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    height: 60vh;
+    width: 100%;
+    padding: 40px;
+}
+.sec9 p{
+    font-size: 19px;
+    padding: 10px;
+    margin-left: 25px;
+}
+.sec10 h1{
+    margin-left: 34px;
+    color: blue;
+}
+.sec10 p{
+    font-size: 19px;
+    margin-left: 34px;
+    margin-bottom: 10px;
+    margin-top: 10px;
+}
+.sec11{
+    background-image:  linear-gradient(rgba(41,98,255,0.4),rgba(41,98,255,0.4)),url(img/1-11\ 2.jpg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    height: 60vh;
+    width: 100%;
+    padding: 40px;
+    text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.7);
+}
+.sec11 h1{
+    color: white;
+    font-size: 40px;
+}
+.sec11 p{
+    color: white;
+    font-size: 22px;
+}
+.sec12{
+    margin-left: 34px;
+}
+.sec12 h1{
+    color: blue;
+    padding: 10px;
+}
+.sec12 p{
+    font-size: 19px;
+    padding: 10px;
+   
+}
+.sec13{
+     margin-left: 34px;
+}
+.sec13 h1{
+    color: blue;
+    padding: 10px;
+}
+.sec13 p{
+    font-size: 19px;
+    padding: 10px;
+    
+}
+.sec14{
+    margin-left: 34px;
+}
+.sec14 h1{
+    color: blue;
+    padding: 10px;
+}
+.sec14 p{
+    font-size: 20px;
+    padding: 10px;
+}
+.sec15{
+     margin-left: 34px;
+}
+.sec15 h1{
+    color: blue;
+}
+.sec15 table{
+    width: 70%;
+    border-collapse: collapse;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    text-align: center;
+    margin-top: 10px;
+    margin-bottom: 10px;
+    border: 2px solid black;
+}
+.sec15 th{
+    padding: 12px 15px;
+    border: 2px solid black;
+}
+.sec15 td{
+    padding: 12px 15px;
+    border: 2px solid black;
+}
+.sec16{
+    background-image:  linear-gradient(rgba(41,98,255,0.4),rgba(41,98,255,0.4)),url(img/Primariaprimergrado2.jpg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    height: 60vh;
+    width: 100%;
+    padding: 40px;
+    text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.7);
+}
+.sec16 h1{
+    color: white;
+    font-size: 40px;
+}
+.sec16 p{
+    color: white;
+    font-size: 22px;
+}
+.sec17{
+   padding: 35px;
+}
+.sec17 h1{
+    color: blue;
+    padding: 10px;
+}
+.sec17 p{
+    padding: 10px;
+    font-size:19px ;
+}
+.sec18{
+    padding:35px ;
+}
+.sec18 h1{
+    color: blue;
+    padding: 10px;
+
+}
+.sec18 p{
+    padding: 10px;
+    font-size:19px ;
+}
+.sec19 h1{
+    color: blue;
+    margin-left: 34px;
+}
+.sec19 table{
+    width: 70%;
+    border-collapse: collapse;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    text-align: center;
+    margin-top: 10px;
+    margin-bottom: 10px;
+    border: 2px solid black;
+    margin-left: 34px;
+}
+.sec19 th{
+    padding: 12px 15px;
+    border: 2px solid black;
+}
+.sec19 td{
+    padding: 12px 15px;
+    border: 2px solid black;
+}
+.sec20{
+    background-image:  linear-gradient(rgba(41,98,255,0.4),rgba(41,98,255,0.4)),url(img/alumnos2.jpg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    height: 60vh;
+    width: 100%;
+    text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.7);
+}
+.sec20 h1{
+    display: flex;
+    flex-direction: row;
+    text-align: center;
+    align-items: center;
+    font-size: 40px;
+    color: white;
+    margin-left: 25%;
+    padding: 10px;
+}
+.sec20 p{
+    display: flex;
+    justify-content: center;
+    padding: 40px;
+    font-size: 25px;
+    color: white;
+    text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.7);
+}
+.sec21 h1{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: blue;
+}
+.sec21 p{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 20px;
+    font-size: 18px;
+}
+.sec22 h1{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: blue;
+}
+.sec22 p{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    font-size: 18px;
+    padding: 20px;
+}
+.sec23 h2{
+    color: blue;
+    padding: 20px;
+}
+.sec23 p{
+   font-size: 18px; 
+   padding: 20px;
+}
+.form1{
+   box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+   transition: box-shadow 0.3s ease;
+   border-radius: 20px;
+   height: 110vh;
+   width: 560px;
+}
+.form2{
+   box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+   transition: box-shadow 0.3s ease;
+   border-radius: 20px;
+   height: 60vh;
+   width: 560px;
+}
+input:focus{
+    outline: none;
+}
+.contenedor1{
+    background-color: white;
+}
+.contenedor2{
+    margin-left: 35px;
+}
+.div3{
+    display: flex;
+    justify-content: center;
+    text-align: center;
+    align-items: center;
+    font-size: 20px;
+    padding-top: 10px;
+    color: blue;
+}
+.div4{
+    display: flex;
+    justify-content: center;
+    text-align: center;
+    align-items: center;
+    font-size: 20px;
+    padding: 30px;
+}
+.div5{
+    display: flex;
+    justify-content: center;
+    text-align: center;
+     color: white;
+    text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.7);
+}
+.div6{
+    display: flex;
+    justify-content: center;
+    text-align: center;
+    padding: 10px;
+    color: white;
+    text-shadow: 2px 2px 8px rgba(0, 0, 0,0.7); 
+    font-size: 25px;
+}
+.div7{
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    font-size: 30px;
+    margin-top: 70px;
+    text-shadow: 2px 2px 8px rgba(0, 0, 0,0.7); 
+}
+.div8{
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    font-size: 25px;
+    text-shadow: 2px 2px 8px rgba(0, 0, 0,0.7); 
+}
+.div9{
+    margin-top: 10px;
+}
+.div10{
+    color: blue;
+    margin-left: 10px;
+}
+.div11{
+    margin-top: 10px;
+    margin-left: 10px;
+    font-size: 20px;
+}
+.div11 input{
+    border-top: none;
+    border-right: none;
+    border-left: none;
+    border-color: black;
+    width: 530px;
+    height: 30px;
+    background-color: rgb(224, 220, 220);
+}
+.div12{
+    margin-top: 10px;
+    margin-left: 10px;
+    font-size: 20px;
+}
+.div12 input{
+    border-top: none;
+    border-right: none;
+    border-left: none;
+    border-color: black;
+    width: 530px;
+    height: 30px;
+    background-color: rgb(224, 220, 220);
+}
+.div13{
+    margin-top: 10px;
+    margin-left: 10px;
+    font-size: 20px;
+}
+.div13 input{
+    border-top: none;
+    border-right: none;
+    border-left: none;
+    border-color: black;
+    width: 530px;
+    height: 30px;
+    background-color: rgb(224, 220, 220);
+}
+.div14{
+    margin-top: 10px;
+    margin-left: 10px;
+    font-size: 20px;
+}
+.div14 input{
+    border-top: none;
+    border-right: none;
+    border-left: none;
+    border-color: black;
+    width: 530px;
+    height: 30px;
+    background-color: rgb(224, 220, 220);
+}
+.div15{
+    color: blue;
+    margin-top: 10px;
+    margin-left: 10px;
+}
+.div15 input{
+    border-top: none;
+    border-right: none;
+    border-left: none;
+    border-color: black;
+    width: 530px;
+    height: 30px;
+    background-color: rgb(224, 220, 220);
+}
+.div16{
+    margin-top: 10px;
+    margin-left: 10px;
+    font-size: 20px;
+}
+.div16 input{
+    border-top: none;
+    border-right: none;
+    border-left: none;
+    border-color: black;
+    width: 530px;
+    height: 30px;
+    background-color: rgb(224, 220, 220);
+}
+.div17{
+    margin-top: 10px;
+    margin-left: 10px;
+    font-size: 20px;
+}  
+.div17 input{
+    border-top: none;
+    border-right: none;
+    border-left: none;
+    border-color: black;
+    width: 530px;
+    height: 30px;
+    background-color: rgb(224, 220, 220);
+}
+.div18{
+    margin-top: 10px;
+    margin-left: 10px;
+    font-size: 20px;
+} 
+.div18 input{
+    border-top: none;
+    border-right: none;
+    border-left: none;
+    border-color: black;
+    width: 530px;
+    height: 30px;
+    background-color: rgb(224, 220, 220);
+}
+.div19{
+    margin-top: 10px;
+    margin-left: 10px;
+    font-size: 20px;
+}  
+.div19 input{
+    border-top: none;
+    border-right: none;
+    border-left: none;
+    border-color: black;
+    width: 530px;
+    height: 30px;
+    background-color: rgb(224, 220, 220);
+} 
+.div20{
+    padding: 30px;
+    display: flex;
+    justify-content: center;
+    color: white;
+    font-size: 25px;
+    text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.7);
+}
+.div21{
+    padding: 30px;
+    display: flex;
+    justify-content: center;
+    color: white;
+    font-size: 25px;
+    text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.7);
+}
+.div22{
+    margin-top: 10px;
+    margin-left: 10px;
+    font-size: 20px;
+}
+.div22 input{
+    border-top: none;
+    border-right: none;
+    border-left: none;
+    border-color: black;
+    width: 530px;
+    height: 30px;
+    background-color: rgb(224, 220, 220);
+}
+.div23{
+    margin-top: 10px;
+    margin-left: 10px;
+    font-size: 20px;
+}
+.div23 input{
+    border-top: none;
+    border-right: none;
+    border-left: none;
+    border-color: black;
+    width: 530px;
+    height: 30px;
+    background-color: rgb(224, 220, 220);
+}
+.div24{
+    margin-top: 10px;
+    margin-left: 10px;
+    font-size: 20px;
+}
+.div24 input{
+    border-top: none;
+    border-right: none;
+    border-left: none;
+    border-color: black;
+    width: 530px;
+    height: 30px;
+    background-color: rgb(224, 220, 220);
+}
+.div25{
+    margin-top: 10px;
+    margin-left: 10px;
+    font-size: 20px;
+}
+.div25 input{
+    border-top: none;
+    border-right: none;
+    border-left: none;
+    border-color: black;
+    width: 530px;
+    height: 30px;
+    background-color: rgb(224, 220, 220);
+}
+.div26{
+    display: flex;
+    justify-content: center;
+    font-size: 25px;
+    text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.7);
+    color: white;
+    margin-top: 30px;
+}
+.div27{
+    display: flex;
+    justify-content: center;
+    font-size: 25px;
+    text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.7);
+    color: white;
+}
+.div28{
+    margin-top: 40px;
+    margin-right: 10px;
+}
+.div29{
+    color: white;
+    text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.7);
+    font-size: 20px;
+}
+.div30{
+    color: white;
+    text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.9);
+    font-size: 25px;
+    margin-right: 90px;
+}
+.div31{
+    color: blue;
+}
+.div32{
+    font-size: 19px;
+}
+.btn1{
+    border-radius: 50px;
+    height: 50px;
+    width: 170px;
+    font-size: 15px;
+    color: black;
+    border: none;
+    background-color:rgb(255, 166, 0) ;
+    margin-left: 30px;
+    cursor: pointer;
+    box-shadow: 0 4px 15px rgba(102, 126, 234, 0.4);
+    transition: all 0.4s ease;
+}
+.btn1:hover{
+    background-color: blue;
+    color: white;
+}
+.btn2{
+    border-radius: 50px;
+    height: 50px;
+    width: 170px;
+    font-size: 15px;
+    background-color: rgb(255, 166, 0);
+    border: none;
+    margin-left: 30px;
+    cursor: pointer;
+    box-shadow: 0 4px 15px rgba(102, 126, 234, 0.4);
+    transition: all 0.4s ease;
+}
+.btn2:hover{
+    background-color: blue;
+    color: white;
+}
+.btn3{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    border-radius: 50px;
+    height: 50px;
+    width: 170px;
+    font-size: 15px;
+    background-color: rgb(255, 166, 0);
+    border: none;
+    margin-left: 540px;
+    margin-top: 20px;
+    cursor: pointer;
+    box-shadow: 0 4px 15px rgba(102, 126, 234, 0.4);
+    transition: all 0.4s ease;
+}
+.btn3:hover{
+    background-color: blue;
+    color: white;
+}
+.btn4{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    border-radius: 50px;
+    height: 50px;
+    width: 170px;
+    font-size: 15px;
+    background-color: rgb(255, 166, 0);
+    border: none;
+    cursor: pointer;
+    margin-left: 540px;
+    margin-top: 20px;
+    transition: all 0.4s ease;
+}
+.btn4:hover{
+    background-color: blue;
+    color: white;
+}
+.btn5{
+    background-color: blue;
+    border: none;
+    border-radius: 50px;
+    cursor: pointer;
+    margin-top: 15px;
+    margin-left: 190px;
+    height: 40px;
+    width: 150px;
+    transition: all 0.4s ease;
+}
+.btn5:hover{
+    background-color: rgb(98, 98, 252);
+    color: white;
+}
+.btn6{
+    background-color: blue;
+    border: none;
+    border-radius: 50px;
+    cursor: pointer;
+    margin-top: 25px;
+    margin-left: 190px;
+    height: 40px;
+    width: 150px;
+    transition: all 0.4s ease;
+}
+.btn6:hover{
+    background-color: rgb(98, 98, 252);
+    color: white;
+}
+.card-section{
+   padding: 100px;
+   display: flex;
+   justify-content: space-between;
+}
+.img-card-top{
+    width: 330px;
+    height: 190px;
+    border-radius: 10px;
+}
+.card-title{
+    color: blue;
+    margin-left: 7px;
+}
+.card-text{
+    margin-left: 7px;
+}
+.card-body{
+    width: 250px;
+}
+.card-button{
+    border-radius: 50px;
+    height: 50px;
+    width: 170px;
+    font-size: 15px;
+    background-color: rgb(255, 166, 0);
+    border: none;
+    cursor: pointer;
+    margin-top: 15px;
+    margin-left: 5px;
+    transition: all 0.4s ease;
+}
+.card-button:hover{
+   background-color: blue;
+   color: white;
+}
+.card1{
+   box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+   transition: box-shadow 0.3s ease;
+   border-radius: 20px;
+   height: 85vh;
+}
+.card1:hover{
+   box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+}
+.card2{
+   box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+   transition: box-shadow 0.3s ease;
+   border-radius: 20px;
+}
+.card2:hover{
+   box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+}
+.card3{
+   box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+   transition: box-shadow 0.3s ease;
+   border-radius: 20px;
+}
+.card3:hover{
+   box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+}
+.dropdown {
+  position: relative;
+}
+.submenu {
+  display: none;
+  position: absolute;
+  top: 100%;
+  left: 0;
+  background: white;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+  min-width: 200px;
+  z-index: 1000;
+}
+.submenu a {
+  display: block;
+  padding: 12px 20px;
+  color: #333;
+  text-decoration: none;
+  border-bottom: 1px solid #eee;
+}
+.submenu a:hover {
+  background: #f5f5f5;
+}
+.dropdown:hover .submenu {
+  display: block;
+}
+footer{
+    background-color: rgb(63, 63, 245);
+}
+.footer-contenido{
+    display: flex;
+    justify-content: space-between;
+    gap: 30px;
+    padding: 8px 30px;
+    flex-wrap: wrap;
+    color: white;
+}
+.footer-columna{
+    flex: 1;
+    min-width: 140px;
+    display: flex;
+    flex-direction: column;
+    color: white;
+    margin-top: 20px;
+}
+.footer-contenido a{
+    color: white;
+}
+
